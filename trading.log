@@ -1,0 +1,61 @@
+2026-06-10 22:43:58  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    NSE Options Trading System V2
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    Entry: VWAP + OI + Candlestick + Score >= 90
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    PSAR : EXIT management only (not for entry)
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    SL   : 20%  BE: +25%  Trail: +40%
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    Window: 9:30 → 14:45  Square-off: 15:15
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    NIFTY expiry  : 16-Jun-2026 (weekly)
+2026-06-10 22:43:58  [INFO   ]  [trading.App]    BANKNIFTY exp : 30-Jun-2026 (monthly)
+2026-06-10 22:43:58  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:43:58  [ERROR  ]  [trading.Feed]  Zerodha: access_token is invalid or expired.
+  IMPORTANT — The access_token must be regenerated EVERY MORNING.
+  It expires at midnight IST regardless of how recently it was used.
+  The API key itself is permanent — the token is the issue.
+  ACTION: Click 'Login with Zerodha' on the dashboard to get today's token.
+  Zerodha error detail: Incorrect `api_key` or `access_token`.
+2026-06-10 22:43:58  [WARNING]  [trading.App]  Zerodha auto-connect failed.
+  Access token expires at midnight IST — regenerate via dashboard login.
+2026-06-10 22:43:58  [INFO   ]  [trading.App]  Dashboard → http://localhost:5004
+2026-06-10 22:43:58  [INFO   ]  [trading.App]  Waitress WSGI server starting
+2026-06-10 22:54:33  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    NSE Options Trading System V2
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    Entry: VWAP + OI + Candlestick + Score >= 90
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    PSAR : EXIT management only (not for entry)
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    SL   : 20%  BE: +25%  Trail: +40%
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    Window: 9:30 → 14:45  Square-off: 15:15
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    NIFTY expiry  : 16-Jun-2026 (weekly)
+2026-06-10 22:54:33  [INFO   ]  [trading.App]    BANKNIFTY exp : 30-Jun-2026 (monthly)
+2026-06-10 22:54:33  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:54:51  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    NSE Options Trading System V2
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    Entry: VWAP + OI + Candlestick + Score >= 90
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    PSAR : EXIT management only (not for entry)
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    SL   : 20%  BE: +25%  Trail: +40%
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    Window: 9:30 → 14:45  Square-off: 15:15
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    NIFTY expiry  : 16-Jun-2026 (weekly)
+2026-06-10 22:54:51  [INFO   ]  [trading.App]    BANKNIFTY exp : 30-Jun-2026 (monthly)
+2026-06-10 22:54:51  [INFO   ]  [trading.App]  ==============================================================
+2026-06-10 22:54:52  [ERROR  ]  [trading.Feed]  Zerodha: access_token is invalid or expired.
+  IMPORTANT — The access_token must be regenerated EVERY MORNING.
+  It expires at midnight IST regardless of how recently it was used.
+  The API key itself is permanent — the token is the issue.
+  ACTION: Click 'Login with Zerodha' on the dashboard to get today's token.
+  Zerodha error detail: Incorrect `api_key` or `access_token`.
+2026-06-10 22:54:52  [WARNING]  [trading.App]  Zerodha auto-connect failed.
+  Access token expires at midnight IST — regenerate via dashboard login.
+2026-06-10 22:54:52  [INFO   ]  [trading.App]  Dashboard → http://localhost:5004
+2026-06-10 22:54:52  [INFO   ]  [trading.App]  Waitress WSGI server starting
+2026-06-10 22:55:16  [INFO   ]  [trading.Feed]  Zerodha ✓  user=Raghuram Dharanipathy  email=draghu_ram@yahoo.com
+2026-06-10 22:55:16  [INFO   ]  [trading.App]  Manual token accepted ✓
+2026-06-10 22:55:20  [INFO   ]  [trading.App]  KiteTicker started — tokens: [256265, 260105]
+2026-06-10 22:55:20  [INFO   ]  [trading.App]  System STARTED  mode=PAPER
+2026-06-10 22:55:21  [INFO   ]  [trading.App]  KiteTicker connected ✓  Subscribed: NIFTY + BANKNIFTY
+2026-06-10 23:02:21  [INFO   ]  [trading.App]  System STOPPED
+2026-06-10 23:02:21  [ERROR  ]  [trading.App]  KiteTicker error 1006: connection was closed uncleanly (peer dropped the TCP connection without previous WebSocket closing handshake)
+2026-06-10 23:02:21  [WARNING]  [trading.App]  KiteTicker closed 1006: connection was closed uncleanly (peer dropped the TCP connection without previous WebSocket closing handshake)
+2026-06-10 23:02:24  [INFO   ]  [trading.App]  Mode → LIVE
+2026-06-10 23:02:26  [INFO   ]  [trading.App]  KiteTicker started — tokens: [256265, 260105]
+2026-06-10 23:02:26  [INFO   ]  [trading.App]  System STARTED  mode=LIVE
+2026-06-10 23:03:42  [INFO   ]  [trading.Feed]  Zerodha ✓  user=Raghuram Dharanipathy  email=draghu_ram@yahoo.com
+2026-06-10 23:03:42  [INFO   ]  [trading.App]  Manual token accepted ✓
+2026-06-10 23:06:49  [INFO   ]  [trading.App]  System STOPPED
